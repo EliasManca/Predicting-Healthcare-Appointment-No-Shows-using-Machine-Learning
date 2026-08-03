@@ -61,8 +61,8 @@ Click the **Open in Colab** badge at the top of this README to execute the noteb
 
 ### Option 2: Run locally
 ```bash
-# 1. Clone the repository (replace with your GitHub repository URL)
-git clone https://colab.research.google.com/drive/1vXbt2RS8ZK4r1d_OTf5iXDNvQjjspOcg#scrollTo=IEUdM_4e9w7I
+# 1. Clone the repository 
+git clone [https://colab.research.google.com/drive/1vXbt2RS8ZK4r1d_OTf5iXDNvQjjspOcg#scrollTo=IEUdM_4e9w7I]
 
 # 2. Navigate into the folder
 cd healthcare-noshow-prediction
