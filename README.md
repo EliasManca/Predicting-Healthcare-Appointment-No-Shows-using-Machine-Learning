@@ -62,7 +62,7 @@ Click the **Open in Colab** badge at the top of this README to execute the noteb
 ### Option 2: Run locally
 ```bash
 # 1. Clone the repository 
-git clone https://github.com/EliasManca/Predicting-Healthcare-Appointment-No-Shows-using-Machine-Learning.git
+git clone [https://github.com/EliasManca/Predicting-Healthcare-Appointment-No-Shows-using-Machine-Learning.git](https://github.com/EliasManca/Predicting-Healthcare-Appointment-No-Shows-using-Machine-Learning.git)
 
 # 2. Navigate into the folder
 cd healthcare-noshow-prediction
